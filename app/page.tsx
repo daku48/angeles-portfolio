@@ -1,14 +1,11 @@
+import ProfilePhoto from "./components/profile-photo";
+import SectionNavigation from "./components/section-navigation";
+
 export default function Home() {
   return (
     <>
       <header className="nav-wrap">
-        <nav className="nav" aria-label="Main">
-          <a className="nav-brand" href="#home">Dirke Angeles</a>
-          <div className="nav-links">
-            <a className="nav-link" href="#about">About</a>
-            <a className="nav-link" href="#skills">Skills</a>
-          </div>
-        </nav>
+        <SectionNavigation />
       </header>
 
       <main id="main">
@@ -17,24 +14,25 @@ export default function Home() {
             <p className="eyebrow">{"Hello, I'm"}</p>
             <h1>Dirke Romaine D. Angeles</h1>
             <p className="hero-role">
-              BSIT Student | Front-End Developer | UI/UX Designer
+              BSIT Student | Front-End Developer | UI/UX Designer | Aspiring
+              Back-End Developer
             </p>
             <p className="hero-description">
-              {"I'm"} a second-year Information Technology student at Holy Cross of
-              Davao College.
+              I&apos;m a second-year Information Technology student at Holy
+              Cross of Davao College. I build responsive websites with HTML,
+              CSS, and JavaScript, and I plan interfaces in Figma and Miro
+              before coding them. I&apos;m still growing, and I&apos;m working
+              toward stronger back-end skills.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">
                 Explore My Projects
               </a>
-              <a className="button button-secondary" href="#resume">
-                View Resume
-              </a>
             </div>
           </div>
 
           <aside className="quick-facts" aria-label="Quick facts">
-            <div className="profile-mark" aria-hidden="true">DA</div>
+            <ProfilePhoto />
             <dl>
               <div>
                 <dt>Program</dt>
@@ -60,6 +58,12 @@ export default function Home() {
         </section>
         <section id="skills" className="section">
           <h2>Skills</h2>
+        </section>
+        <section id="projects" className="section">
+          <h2>Projects</h2>
+        </section>
+        <section id="contact" className="section">
+          <h2>Contact</h2>
         </section>
       </main>
     </>
