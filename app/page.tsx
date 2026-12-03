@@ -53,8 +53,49 @@ export default function Home() {
             </dl>
           </aside>
         </section>
-        <section id="about" className="section">
-          <h2>About</h2>
+        <section id="about" className="section about-section">
+          <div className="section-heading">
+            <p className="eyebrow">About</p>
+            <h2>About Me</h2>
+          </div>
+          <div className="about-grid">
+            <article className="about-card">
+              <h3>Education</h3>
+              <p>
+                I&apos;m in my second year of the BSIT program at Holy Cross
+                of Davao College. My coursework includes web development,
+                human-computer interaction, programming, and UI/UX. I
+                completed Senior High School in Computer Systems Servicing at
+                F. Bustamante National High School from 2023 to 2025.
+              </p>
+            </article>
+            <article className="about-card">
+              <h3>Focus Areas</h3>
+              <p>
+                I focus on front-end development, turning designs into clean,
+                responsive pages. I&apos;m building entry-level UI/UX skills
+                through wireframes and prototypes, and I&apos;m learning
+                back-end development.
+              </p>
+            </article>
+            <article className="about-card">
+              <h3>Learning &amp; Problem Solving</h3>
+              <p>
+                I learn through coursework and building. I plan the layout
+                first, then code and refine it, aiming for clean layouts,
+                consistent branding, and simple navigation.
+              </p>
+            </article>
+            <article className="about-card">
+              <h3>Where I&apos;m Headed</h3>
+              <p>
+                I want to strengthen my front-end and design skills, deepen my
+                JavaScript knowledge, and add back-end skills so I can build
+                complete web applications. I&apos;m open to learning on real
+                team projects.
+              </p>
+            </article>
+          </div>
         </section>
         <section id="skills" className="section">
           <h2>Skills</h2>
