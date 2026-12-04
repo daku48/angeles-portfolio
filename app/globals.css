@@ -127,6 +127,136 @@ body {
   gap: 1rem;
 }
 
+.projects-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "media details";
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--surface);
+}
+
+.project-card:nth-child(even) {
+  grid-template-areas: "details media";
+}
+
+.project-media {
+  grid-area: media;
+  min-width: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.project-image-link {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  background: var(--bg);
+}
+
+.project-image {
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.project-image-link:hover .project-image {
+  transform: scale(1.035);
+}
+
+.project-image-placeholder {
+  aspect-ratio: 16 / 10;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  background: var(--bg);
+  color: var(--muted);
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.project-screenshot-button {
+  width: fit-content;
+}
+
+.project-details {
+  grid-area: details;
+  min-width: 0;
+}
+
+.project-label {
+  margin-bottom: 0.6rem;
+  color: var(--accent);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.project-details h3 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  letter-spacing: -0.035em;
+}
+
+.project-description,
+.project-role {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.project-description {
+  margin-top: 0.85rem;
+}
+
+.project-role {
+  margin-top: 0.8rem;
+}
+
+.project-role strong {
+  color: var(--text);
+}
+
+.project-tags {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.project-tags li {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.project-highlights {
+  margin-top: 1rem;
+  padding-left: 1.2rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.project-highlights li + li {
+  margin-top: 0.35rem;
+}
+
 .skill-card {
   padding: clamp(1.25rem, 2.5vw, 2rem);
   border: 1px solid var(--border);
@@ -417,6 +547,16 @@ body {
   .about-grid { grid-template-columns: 1fr; }
 
   .skills-grid { grid-template-columns: 1fr; }
+
+  .project-card,
+  .project-card:nth-child(even) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "media"
+      "details";
+  }
+
+  .project-screenshot-button { width: 100%; }
 }
 
 @media (max-width: 520px) {

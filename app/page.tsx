@@ -1,5 +1,54 @@
 import ProfilePhoto from "./components/profile-photo";
+import ProjectScreenshot from "./components/project-screenshot";
 import SectionNavigation from "./components/section-navigation";
+
+const projects = [
+  {
+    number: "01",
+    title: "D's Sweet Heritage",
+    image: "/projects/ds-sweet-heritage.jpg",
+    description:
+      "A multi-page site for a Filipino kakanin business, with a full-width photo hero, woven-pattern heading, and product cards for Puto Bumbong, Kuchinta, and Biko Special.",
+    roleLabel: "My role:",
+    role: "Designed the UI/UX in Miro and Figma, then built it.",
+    technologies: ["HTML", "CSS", "JavaScript", "Figma", "Miro"],
+    highlights: [
+      "Navigation for Home, Our Kakanin, About Us, and Check Out",
+      "Banana-leaf green, gold, and woven textures",
+      "Product cards with Details buttons",
+    ],
+  },
+  {
+    number: "02",
+    title: "Dive",
+    image: "/projects/dive.jpg",
+    description:
+      'An ocean-blue, glass-style landing page with rounded navigation, a search field, the headline "Together we keep the blue alive," and a Dive Deeper call to action.',
+    roleLabel: "Focus:",
+    role: "Layout, rounded components, and a cohesive blue palette.",
+    technologies: [],
+    highlights: [
+      "Rounded, icon-labelled navigation",
+      "Search field paired with a call to action",
+      "Translucent panels on a single-color theme",
+    ],
+  },
+  {
+    number: "03",
+    title: "Regal Time Pieces",
+    image: "/projects/regal-time-pieces.jpg",
+    description:
+      'A vintage watch landing page with a dark hero photo, script lettering, an "Explore Collection" button, and round seal-style navigation.',
+    roleLabel: "Focus:",
+    role: "A strong visual theme with script and condensed type pairing.",
+    technologies: [],
+    highlights: [
+      "Full-screen image hero",
+      "Seal-style navigation buttons",
+      "Clear call to action",
+    ],
+  },
+];
 
 export default function Home() {
   return (
@@ -156,7 +205,48 @@ export default function Home() {
           </div>
         </section>
         <section id="projects" className="section">
-          <h2>Projects</h2>
+          <div className="section-heading">
+            <p className="eyebrow">Projects</p>
+            <h2>Featured Projects</h2>
+            <p className="section-intro">
+              Three front-end website designs. Each one has a different look
+              and theme.
+            </p>
+          </div>
+          <div className="projects-list">
+            {projects.map((project) => (
+              <article className="project-card" key={project.number}>
+                <ProjectScreenshot
+                  src={project.image}
+                  alt={`${project.title} website screenshot`}
+                  title={project.title}
+                />
+                <div className="project-details">
+                  <p className="project-label">Project {project.number}</p>
+                  <h3>{project.title}</h3>
+                  <p className="project-description">{project.description}</p>
+                  <p className="project-role">
+                    <strong>{project.roleLabel}</strong> {project.role}
+                  </p>
+                  {project.technologies.length > 0 && (
+                    <ul
+                      className="project-tags"
+                      aria-label={`${project.title} technologies`}
+                    >
+                      {project.technologies.map((technology) => (
+                        <li key={technology}>{technology}</li>
+                      ))}
+                    </ul>
+                  )}
+                  <ul className="project-highlights">
+                    {project.highlights.map((highlight) => (
+                      <li key={highlight}>{highlight}</li>
+                    ))}
+                  </ul>
+                </div>
+              </article>
+            ))}
+          </div>
         </section>
         <section id="contact" className="section">
           <h2>Contact</h2>
