@@ -26,17 +26,17 @@
 
 .typewriter-loader-art {
   display: block;
-  width: min(100vw, 177.78vh, 1280px);
-  max-height: 100vh;
+  width: min(100vw, 177.78dvh);
+  max-height: 100dvh;
   height: auto;
   object-fit: contain;
   mask-image:
-    linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent),
-    linear-gradient(to bottom, transparent 0, #000 6%, #000 94%, transparent);
+    linear-gradient(to right, transparent 0, #000 8%, #000 92%, transparent),
+    linear-gradient(to bottom, transparent 0, #000 14%, #000 86%, transparent);
   mask-composite: intersect;
   -webkit-mask-image:
-    linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent),
-    linear-gradient(to bottom, transparent 0, #000 6%, #000 94%, transparent);
+    linear-gradient(to right, transparent 0, #000 8%, #000 92%, transparent),
+    linear-gradient(to bottom, transparent 0, #000 14%, #000 86%, transparent);
   -webkit-mask-composite: source-in;
   animation: typewriter-loader-art-exit 1.15s ease-in-out 4.65s forwards;
 }
