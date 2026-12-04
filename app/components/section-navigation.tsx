@@ -44,7 +44,7 @@ export default function SectionNavigation() {
   return (
     <nav className="nav" aria-label="Main navigation">
       <a className="nav-brand" href="#home">
-        Dirke Angeles
+        DIRKE
       </a>
       <button
         className="nav-toggle"

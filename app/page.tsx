@@ -1,3 +1,4 @@
+import HeroBackgroundVideo from "./components/hero-background-video";
 import ProfilePhoto from "./components/profile-photo";
 import ProjectScreenshot from "./components/project-screenshot";
 import SectionNavigation from "./components/section-navigation";
@@ -59,47 +60,42 @@ export default function Home() {
 
       <main id="main">
         <section id="home" className="hero-section">
+          <HeroBackgroundVideo />
           <div className="hero-copy">
-            <p className="eyebrow">{"Hello, I'm"}</p>
-            <h1>Dirke Romaine D. Angeles</h1>
+            <p className="eyebrow">Hi there, I&apos;m</p>
+            <h1>I Am a Web Developer</h1>
             <p className="hero-role">
-              BSIT Student | Front-End Developer | UI/UX Designer | Aspiring
-              Back-End Developer
+              Dirke Angeles <span aria-hidden="true">·</span> BSIT Student
             </p>
             <p className="hero-description">
-              I&apos;m a second-year Information Technology student at Holy
-              Cross of Davao College. I build responsive websites with HTML,
-              CSS, and JavaScript, and I plan interfaces in Figma and Miro
-              before coding them. I&apos;m still growing, and I&apos;m working
-              toward stronger back-end skills.
+              I&apos;m a front-end developer and UI/UX designer in the making,
+              building responsive websites and thoughtful digital experiences
+              while studying Information Technology at Holy Cross of Davao
+              College.
             </p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#projects">
-                Explore My Projects
+              <a className="button button-primary hero-cta" href="#about">
+                Get to Know Me
+                <svg
+                  className="hero-cta-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M5 12h14m-6-6 6 6-6 6"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
               </a>
             </div>
           </div>
 
-          <aside className="quick-facts" aria-label="Quick facts">
+          <aside className="hero-portrait" aria-label="Portrait">
             <ProfilePhoto />
-            <dl>
-              <div>
-                <dt>Program</dt>
-                <dd>BSIT, Second Year</dd>
-              </div>
-              <div>
-                <dt>School</dt>
-                <dd>Holy Cross of Davao College</dd>
-              </div>
-              <div>
-                <dt>Focus</dt>
-                <dd>Front-End Web Development</dd>
-              </div>
-              <div>
-                <dt>Certified</dt>
-                <dd>Computer Systems Servicing NC II</dd>
-              </div>
-            </dl>
           </aside>
         </section>
         <section id="about" className="section about-section">

@@ -25,11 +25,12 @@ export default function ProfilePhoto() {
       ) : (
         <Image
           className="profile-image"
-          src="/profile/me.jpg"
+          src="/profile/me.png"
           alt="Portrait of Dirke Romaine D. Angeles"
-          width={480}
-          height={600}
-          sizes="(max-width: 850px) 100vw, 35vw"
+          width={768}
+          height={1365}
+          sizes="(max-width: 850px) 75vw, 36vw"
+          loading="eager"
           onError={() => setImageFailed(true)}
         />
       )}
