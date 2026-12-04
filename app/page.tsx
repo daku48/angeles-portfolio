@@ -249,9 +249,84 @@ export default function Home() {
           </div>
         </section>
         <section id="contact" className="section">
-          <h2>Contact</h2>
+          <div className="section-heading">
+            <p className="eyebrow">Contact</p>
+            <h2>Get In Touch</h2>
+            <p className="section-intro">
+              I&apos;m happy to hear about learning opportunities,
+              collaborations, and feedback on my work.
+            </p>
+          </div>
+          <div className="contact-grid">
+            <article className="contact-card">
+              <span className="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M3.75 6.75h16.5v10.5H3.75z"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="m4.5 7.5 7.5 6 7.5-6"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:dirkeangeles05@gmail.com">
+                  dirkeangeles05@gmail.com
+                </a>
+              </div>
+            </article>
+            <article className="contact-card">
+              <span className="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M19 10.1c0 5-7 10.15-7 10.15S5 15.1 5 10.1a7 7 0 1 1 14 0Z"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinejoin="round"
+                  />
+                  <circle
+                    cx="12"
+                    cy="10"
+                    r="2.25"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                  />
+                </svg>
+              </span>
+              <div>
+                <h3>Location</h3>
+                <p>Davao City, Philippines</p>
+              </div>
+            </article>
+          </div>
+          <div className="contact-actions">
+            <a
+              className="button button-primary"
+              href="mailto:dirkeangeles05@gmail.com"
+            >
+              Send me an email
+            </a>
+          </div>
         </section>
       </main>
+      <footer className="site-footer">
+        <div className="footer-inner">
+          <a className="footer-brand" href="#home">
+            Dirke Angeles
+          </a>
+          <p className="footer-copyright">
+            &copy; 2026 Dirke Romaine D. Angeles.
+          </p>
+        </div>
+      </footer>
     </>
   );
 }
