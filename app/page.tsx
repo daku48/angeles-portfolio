@@ -255,6 +255,8 @@ export default function Home() {
               <h3>Tools</h3>
               <ul className="skill-tags" aria-label="Tools">
                 <li>Visual Studio Code</li>
+                <li>Android Studio</li>
+                <li>Firebase</li>
                 <li>Git &amp; GitHub (basic)</li>
                 <li>Microsoft Word</li>
                 <li>Excel</li>
