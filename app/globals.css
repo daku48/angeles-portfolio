@@ -11,6 +11,50 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+.typewriter-loader-overlay {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #000;
+  opacity: 1;
+  pointer-events: none;
+  animation: typewriter-loader-dismiss 1.15s ease-in-out 4.65s forwards;
+}
+
+.typewriter-loader-art {
+  display: block;
+  width: min(100vw, 177.78vh, 1280px);
+  max-height: 100vh;
+  height: auto;
+  object-fit: contain;
+  mask-image:
+    linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent),
+    linear-gradient(to bottom, transparent 0, #000 6%, #000 94%, transparent);
+  mask-composite: intersect;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent),
+    linear-gradient(to bottom, transparent 0, #000 6%, #000 94%, transparent);
+  -webkit-mask-composite: source-in;
+  animation: typewriter-loader-art-exit 1.15s ease-in-out 4.65s forwards;
+}
+
+@keyframes typewriter-loader-dismiss {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@keyframes typewriter-loader-art-exit {
+  to {
+    filter: blur(6px);
+    transform: scale(1.025);
+  }
+}
+
 html {
   scroll-behavior: smooth;
   scrollbar-width: none;
@@ -823,6 +867,8 @@ button { cursor: pointer; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .typewriter-loader-overlay { display: none; }
+
   .hero-cta,
   .hero-cta-arrow {
     animation: none;

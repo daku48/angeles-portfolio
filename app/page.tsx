@@ -1,5 +1,6 @@
 import HeroBackgroundVideo from "./components/hero-background-video";
 import ProfilePhoto from "./components/profile-photo";
+import TypewriterLoadingScreen from "./components/typewriter-loading-screen";
 import ProjectGallery from "./components/project-gallery";
 import ProjectScreenshot from "./components/project-screenshot";
 import SectionNavigation from "./components/section-navigation";
@@ -107,6 +108,7 @@ const projects: Project[] = [
 export default function Home() {
   return (
     <>
+      <TypewriterLoadingScreen />
       <header
         className="nav-wrap"
         style={{
