@@ -84,7 +84,7 @@ const projects: Project[] = [
       },
     ],
     description:
-      "An Android emergency preparedness app for Davao City, with evacuation centers, public alerts, emergency contacts, hazard updates, preparedness guides, and notifications.",
+      "A group project for IPT: an Android emergency preparedness app for Davao City, with evacuation centers, public alerts, emergency contacts, hazard updates, preparedness guides, and notifications.",
     roleLabel: "Built with:",
     role: "Kotlin, Jetpack Compose, and Firebase services.",
     technologies: [
@@ -107,7 +107,13 @@ const projects: Project[] = [
 export default function Home() {
   return (
     <>
-      <header className="nav-wrap">
+      <header
+        className="nav-wrap"
+        style={{
+          backdropFilter: "blur(18px) saturate(140%)",
+          WebkitBackdropFilter: "blur(18px) saturate(140%)",
+        }}
+      >
         <SectionNavigation />
       </header>
 
