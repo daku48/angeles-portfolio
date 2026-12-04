@@ -192,8 +192,64 @@ body {
   font-weight: 700;
 }
 
+.project-gallery {
+  grid-area: media;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  list-style: none;
+}
+
+.project-gallery li {
+  min-width: 0;
+}
+
+.project-gallery-link {
+  position: relative;
+  display: block;
+  aspect-ratio: 9 / 19;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  background: var(--bg);
+}
+
+.project-gallery-image {
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.project-gallery-link:hover .project-gallery-image {
+  transform: scale(1.035);
+}
+
+.project-gallery-link:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.project-gallery-caption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 1.2rem 0.35rem 0.45rem;
+  background: linear-gradient(transparent, rgba(14, 18, 24, 0.92));
+  color: var(--text);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
 .project-screenshot-button {
   width: fit-content;
+}
+
+.project-repo-link {
+  width: fit-content;
+  margin-top: 1.15rem;
 }
 
 .project-details {

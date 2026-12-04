@@ -1,9 +1,23 @@
 import HeroBackgroundVideo from "./components/hero-background-video";
 import ProfilePhoto from "./components/profile-photo";
+import ProjectGallery from "./components/project-gallery";
 import ProjectScreenshot from "./components/project-screenshot";
 import SectionNavigation from "./components/section-navigation";
 
-const projects = [
+type Project = {
+  number: string;
+  title: string;
+  image?: string;
+  screenshots?: { src: string; alt: string; label: string }[];
+  description: string;
+  roleLabel: string;
+  role: string;
+  technologies: string[];
+  highlights: string[];
+  githubUrl?: string;
+};
+
+const projects: Project[] = [
   {
     number: "01",
     title: "D's Sweet Heritage",
@@ -48,6 +62,45 @@ const projects = [
       "Seal-style navigation buttons",
       "Clear call to action",
     ],
+  },
+  {
+    number: "04",
+    title: "Andam Davao",
+    screenshots: [
+      {
+        src: "/projects/andam-davao-home.jpg",
+        alt: "Andam Davao home screen with weather and emergency service shortcuts",
+        label: "Home",
+      },
+      {
+        src: "/projects/andam-davao-map.jpg",
+        alt: "Evacuation map showing Davao centers and map markers",
+        label: "Evacuation map",
+      },
+      {
+        src: "/projects/andam-davao-more.jpg",
+        alt: "More menu with hotlines, preparedness guides, emergency contacts, and settings",
+        label: "More",
+      },
+    ],
+    description:
+      "An Android emergency preparedness app for Davao City, with evacuation centers, public alerts, emergency contacts, hazard updates, preparedness guides, and notifications.",
+    roleLabel: "Built with:",
+    role: "Kotlin, Jetpack Compose, and Firebase services.",
+    technologies: [
+      "Kotlin",
+      "Jetpack Compose",
+      "Firebase Authentication",
+      "Cloud Firestore",
+      "Firebase Realtime Database",
+      "Firebase Cloud Messaging",
+    ],
+    highlights: [
+      "Find evacuation centers and read live public announcements",
+      "Manage emergency contacts and favorite evacuation centers",
+      "Receive emergency, weather, and evacuation alerts",
+    ],
+    githubUrl: "https://github.com/daku48/Andam-Davao",
   },
 ];
 
@@ -173,6 +226,17 @@ export default function Home() {
               </ul>
             </article>
             <article className="skill-card">
+              <h3>Android Development</h3>
+              <ul className="skill-tags" aria-label="Android development skills">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Firebase Authentication</li>
+                <li>Cloud Firestore</li>
+                <li>Firebase Realtime Database</li>
+                <li>Firebase Cloud Messaging</li>
+              </ul>
+            </article>
+            <article className="skill-card">
               <h3>Back-End Development</h3>
               <ul className="skill-tags" aria-label="Back-end development skills">
                 <li>Entry level</li>
@@ -205,18 +269,25 @@ export default function Home() {
             <p className="eyebrow">Projects</p>
             <h2>Featured Projects</h2>
             <p className="section-intro">
-              Three front-end website designs. Each one has a different look
-              and theme.
+              Four projects across web and Android, including an emergency
+              preparedness app for Davao City.
             </p>
           </div>
           <div className="projects-list">
             {projects.map((project) => (
               <article className="project-card" key={project.number}>
-                <ProjectScreenshot
-                  src={project.image}
-                  alt={`${project.title} website screenshot`}
-                  title={project.title}
-                />
+                {project.screenshots ? (
+                  <ProjectGallery
+                    images={project.screenshots}
+                    title={project.title}
+                  />
+                ) : project.image ? (
+                  <ProjectScreenshot
+                    src={project.image}
+                    alt={`${project.title} website screenshot`}
+                    title={project.title}
+                  />
+                ) : null}
                 <div className="project-details">
                   <p className="project-label">Project {project.number}</p>
                   <h3>{project.title}</h3>
@@ -233,6 +304,16 @@ export default function Home() {
                         <li key={technology}>{technology}</li>
                       ))}
                     </ul>
+                  )}
+                  {project.githubUrl && (
+                    <a
+                      className="button button-secondary project-repo-link"
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View on GitHub
+                    </a>
                   )}
                   <ul className="project-highlights">
                     {project.highlights.map((highlight) => (
