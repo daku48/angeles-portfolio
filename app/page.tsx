@@ -355,7 +355,7 @@ export default function Home() {
           <div className="resume-grid">
             <article className="resume-preview">
               <img
-                src="/resume/dirke-angeles-resume-page.png"
+                src="/resume/dirke-angeles-resume.png"
                 alt="Screenshot of Dirke Angeles resume"
               />
             </article>
