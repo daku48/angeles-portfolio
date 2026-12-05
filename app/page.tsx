@@ -152,6 +152,14 @@ export default function Home() {
                   />
                 </svg>
               </a>
+              <a
+                className="button button-secondary"
+                href="/resume/dirke-angeles-resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Resume
+              </a>
             </div>
           </div>
 
@@ -333,6 +341,62 @@ export default function Home() {
                 </div>
               </article>
             ))}
+          </div>
+        </section>
+        <section id="resume" className="section resume-section">
+          <div className="section-heading">
+            <p className="eyebrow">Resume</p>
+            <h2>Experience &amp; Education</h2>
+            <p className="section-intro">
+              Front-end development, UI/UX design, web projects, and my
+              BSIT education in one document.
+            </p>
+          </div>
+          <div className="resume-grid">
+            <article className="resume-preview">
+              <iframe
+                src="/resume/dirke-angeles-resume.pdf#view=FitH"
+                title="Dirke Angeles resume"
+              />
+            </article>
+            <article className="resume-details">
+              <h3>Dirke Angeles</h3>
+              <p className="resume-summary">
+                Motivated and detail-oriented BSIT student with foundational
+                knowledge in front-end development and UI/UX design.
+              </p>
+              <dl className="resume-facts">
+                <div>
+                  <dt>Experience</dt>
+                  <dd>Front-End Developer &amp; UI/UX Designer</dd>
+                </div>
+                <div>
+                  <dt>Education</dt>
+                  <dd>Bachelor of Science in Information Technology</dd>
+                </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Davao City, Philippines</dd>
+                </div>
+              </dl>
+              <div className="resume-actions">
+                <a
+                  className="button button-primary"
+                  href="/resume/dirke-angeles-resume.pdf"
+                  download="Dirke-Angeles-Resume.pdf"
+                >
+                  Download PDF
+                </a>
+                <a
+                  className="button button-secondary"
+                  href="/resume/dirke-angeles-resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open Resume
+                </a>
+              </div>
+            </article>
           </div>
         </section>
         <section id="contact" className="section">
