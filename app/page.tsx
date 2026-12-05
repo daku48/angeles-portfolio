@@ -354,9 +354,9 @@ export default function Home() {
           </div>
           <div className="resume-grid">
             <article className="resume-preview">
-              <iframe
-                src="/resume/dirke-angeles-resume.pdf#view=FitH"
-                title="Dirke Angeles resume"
+              <img
+                src="/resume/dirke-angeles-resume-page.png"
+                alt="Screenshot of Dirke Angeles resume"
               />
             </article>
             <article className="resume-details">
